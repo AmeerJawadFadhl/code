@@ -2,6 +2,8 @@
 
 Authors: Alaa H. Jassim, Ameer J. Fadhl, Haneen Abd Alhussien Altaie, Mahdi F. Jawaad
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24570468.svg)](https://doi.org/10.5281/zenodo.24570468)
+
 Python scripts that reproduce the original analyses in the review: the reanalysis of
 two public datasets (Sections 9.6 and 9.7, Figures 6 and 7, Supplementary Tables S2-S7)
 and the calculated Figures 1-5.
@@ -79,6 +81,12 @@ Intermediate files: `baselines.csv` (Section 9.6), `ar_feat.npz` and `ar_fit.npz
 - The Arendes log conductance is in the dataset's own units, and no conversion to resistance is made.
 - Treat downloaded archives as untrusted input. Extract them into their own folder and
   pass paths as arguments (for example, `python -I script.py <path>`).
+
+## How to cite
+
+Jassim, A.H.; Fadhl, A.J.; Altaie, H.A.A.; Jawaad, M.F. Analysis code for "Mechanistic Origins
+of Baseline Drift in Metal-Oxide Semiconductor Gas Sensors" (v1.0.0). Zenodo 2026.
+https://doi.org/10.5281/zenodo.24570468
 
 ## License
 
